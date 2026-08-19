@@ -1,0 +1,6 @@
+{
+  "name": "PassionPath & Career Intelligence Studio",
+  "description": "AI-powered career passion blueprint generator, deep NotebookLM-style research intelligence studio, and doubt-clearing mentor agent for future academic and career plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
